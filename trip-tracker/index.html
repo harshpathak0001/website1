@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trip convoy map (prototype)</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div>
+          <h1>Trip convoy map</h1>
+          <p class="lede">
+            Demo of several vehicles on one map with live-looking movement and
+            speed. Three markers are simulated. You can add this phone as a
+            real GPS pin.
+          </p>
+        </div>
+        <p class="banner">
+          This page does not yet sync friends over the internet. Next step:
+          add a trip code plus Supabase or Firebase. See
+          <code>docs/trip-tracker-plan.md</code>.
+        </p>
+        <div class="actions">
+          <button id="share-location" type="button">Share my location</button>
+          <button id="stop-share" class="secondary" type="button" disabled>
+            Stop sharing
+          </button>
+        </div>
+        <div id="traveler-list" class="list"></div>
+      </aside>
+      <div id="map" role="application" aria-label="Trip map"></div>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
